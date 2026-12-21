@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 71104,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "78306d4b79bc12df13503711ea4a8ff55a8b6c26c42cde7886e64fa473e6a765",
+      "sha256": "78306d4b79bc12df13503711ea4a8ff55a8b6c26c42cde7886e64fa473e6a765"
+    },
+    "source": {
+      "bytes": 5774,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "4d10f774bc30e53aeb2322bdc6e0cc492790136f9144df0094d8d5fc7edc1ca3",
+      "sha256": "4d10f774bc30e53aeb2322bdc6e0cc492790136f9144df0094d8d5fc7edc1ca3"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Extending the cubic example of Katzman, Schwede, Singh and Zhang (2013, Example 4.5, p. 8), we answer both parts of Nambi and Selvaraja’s Question 3.10 (arXiv:2612.04627v1, §3, p. 14) in the negative. For every r ≥ 3 a two-generated prime ideal in a Cohen–Macaulay local surface satisfies their hypotheses and has equal symbolic and ordinary powers exactly at exponents 1,…,r−1. We compute the length of the discrepancy and show that the largest ordinary power containing the nth symbolic power has exponent n−⌊n/r⌋.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "617fad570a60f116c420b313e154bb0f476124f9",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/617fad570a60f116c420b313e154bb0f476124f9/D5/S3/Factorization/IdealPowers/NambiSelvarajaSymbolicPowers.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 71104,
+      "sha256": "78306d4b79bc12df13503711ea4a8ff55a8b6c26c42cde7886e64fa473e6a765",
+      "url": "/api/v1/collected-papers/nambi-selvaraja-2026-question-3-10/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-21T19:40:56.058788404Z",
+    "record": "nambi-selvaraja-2026-question-3-10",
+    "repository_name": "10.5281-zenodo.25502939-delayed-failure-of-equality-of-symbolic-and-ordinary-powers-in-nambi-and",
+    "source": {
+      "bytes": 5774,
+      "sha256": "4d10f774bc30e53aeb2322bdc6e0cc492790136f9144df0094d8d5fc7edc1ca3",
+      "url": "/api/v1/collected-papers/nambi-selvaraja-2026-question-3-10/files/source?version=1"
+    },
+    "title": "Delayed failure of equality of symbolic and ordinary powers in Nambi and Selvaraja's question: extending the example of Katzman, Schwede, Singh and Zhang",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-21T19:40:56.058788404Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "nambi-selvaraja-2026-question-3-10"
+  }
+}
