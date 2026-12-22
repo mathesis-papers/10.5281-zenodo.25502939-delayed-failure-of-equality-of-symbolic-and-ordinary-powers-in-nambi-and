@@ -5,13 +5,15 @@
 Extending the cubic example of Katzman, Schwede, Singh and Zhang (2013, Example 4.5, p. 8), we answer both parts of Nambi and Selvaraja’s Question 3.10 (arXiv:2612.04627v1, §3, p. 14) in the negative. For every r ≥ 3 a two-generated prime ideal in a Cohen–Macaulay local surface satisfies their hypotheses and has equal symbolic and ordinary powers exactly at exponents 1,…,r−1. We compute the length of the discrepancy and show that the largest ordinary power containing the nth symbolic power has exponent n−⌊n/r⌋.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25502940](https://doi.org/10.5281/zenodo.25502940)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25502939](https://doi.org/10.5281/zenodo.25502939)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [nambi-selvaraja-2026-question-3-10](https://mathesis-omega-research.apps.chrono-ai.fun/papers/nambi-selvaraja-2026-question-3-10?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Delayed failure of equality of symbolic and ordinary powers in Nambi and Selvaraja's question: extending the example of Katzman, Schwede, Singh and Zhang. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/nambi-selvaraja-2026-question-3-10?version=1
+Haobo Ma, Wenlin Zhang (2026). Delayed failure of equality of symbolic and ordinary powers in Nambi and Selvaraja's question: extending the example of Katzman, Schwede, Singh and Zhang. Mathesis, version 1. https://doi.org/10.5281/zenodo.25502940
 
 ## Statement progress
 
